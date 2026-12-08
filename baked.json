@@ -1,0 +1,113 @@
+{
+ "scale": 2.704615164995152,
+ "atlases": {
+  "Bookcase_Mesh": "baked-bookcase.webp"
+ },
+ "textures": {
+  "Wall": {
+   "file": "tex/wall.webp",
+   "tile": 2.0,
+   "detail": true
+  },
+  "Ceiling": {
+   "file": "tex/ceiling.webp",
+   "tile": 2.0,
+   "detail": true
+  },
+  "Wood": {
+   "file": "tex/wood.webp",
+   "tile": 1.0,
+   "detail": true
+  },
+  "Pine": {
+   "file": "tex/pine.webp",
+   "tile": 1.0,
+   "detail": true
+  },
+  "DarkWood": {
+   "file": "tex/darkwood.webp",
+   "tile": 1.0,
+   "detail": true
+  },
+  "Black": {
+   "file": "tex/black.webp",
+   "tile": 1.0,
+   "detail": true
+  },
+  "Ficus": {
+   "file": "tex/ficus.webp",
+   "tile": 0.5,
+   "detail": true
+  },
+  "WardrobeWhite": {
+   "file": "tex/wardrobewhite.webp",
+   "tile": 2.0,
+   "detail": true
+  },
+  "BookcaseWhite": {
+   "file": "tex/bookcasewhite.webp",
+   "tile": 2.0,
+   "detail": true
+  },
+  "SofaFabric": {
+   "file": "tex/sofafabric.webp",
+   "tile": 0.25,
+   "detail": true
+  },
+  "BlanketPink": {
+   "file": "tex/blanketpink.webp",
+   "tile": 0.25,
+   "detail": true
+  },
+  "PillowBlue": {
+   "file": "tex/pillowblue.webp",
+   "tile": 0.25,
+   "detail": true
+  },
+  "CaseFabric": {
+   "file": "tex/casefabric.webp",
+   "tile": 0.25,
+   "detail": true
+  },
+  "Curtain": {
+   "file": "tex/curtain.webp",
+   "tile": 0.25,
+   "detail": true
+  },
+  "PadBlue": {
+   "file": "tex/padblue.webp",
+   "tile": 0.25,
+   "detail": true
+  },
+  "Terracotta": {
+   "file": "tex/terracotta.webp",
+   "tile": 0.5,
+   "detail": true
+  },
+  "Stone": {
+   "file": "tex/stone.webp",
+   "tile": 0.5,
+   "detail": true
+  },
+  "PotCeramic": {
+   "file": "tex/potceramic.webp",
+   "tile": 0.3,
+   "detail": true
+  },
+  "Paper": {
+   "file": "tex/paper.webp",
+   "tile": 0.6,
+   "detail": true
+  },
+  "Floor": {
+   "file": "tex/parquet.webp",
+   "tile": 1,
+   "detail": false
+  },
+  "Sansevieria": {
+   "file": "tex/sansevieria.webp",
+   "tile": 1,
+   "detail": false
+  }
+ }
+}

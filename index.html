@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hart Room · Fabio Antonucci</title>
+    <meta name="description" content="Fabio Antonucci (Hart): materials engineering student, electronic music producer and iOS developer. Walk through his room in Napoli: apps, music, art and studies." />
+    <meta property="og:title" content="Hart Room · Fabio Antonucci" />
+    <meta property="og:description" content="An interactive 3D portfolio: apps, music, art and studies, in Fabio's room." />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0d0b10" />
+    <script type="module" crossorigin src="./assets/index--3Lb6WO1.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-GnQGjjZ_.css">
+  </head>
+  <body>
+    <!-- HTML layer (laptop OS) sits BELOW the 3D canvas; the canvas cuts a transparent hole where the screen is -->
+    <div id="css"></div>
+    <div id="gl"></div>
+
+    <div id="hotspots" class="off"></div>
+    <div id="label" hidden></div>
+    <nav id="menu" aria-label="Portfolio"></nav>
+
+    <!-- intro card: who this is + how to move (text in src/config.js "intro") -->
+    <section id="intro" hidden>
+      <h1></h1>
+      <p class="role"></p>
+      <p class="how">Drag to look around · WASD or arrows to walk · click the floor to go there · click objects to open them</p>
+      <p class="links"></p>
+      <button type="button">Enter the room</button>
+    </section>
+    <button id="back" type="button">← Back</button>
+
+    <aside id="music" hidden>
+      <header>
+        <span>Now playing</span>
+        <button id="music-close" type="button">Close</button>
+      </header>
+      <div id="music-body"></div>
+    </aside>
+
+    <!-- story card for some close-ups (university, post-its) -->
+    <aside id="panel" hidden><div class="panel-body"></div></aside>
+
+    <!-- film look: vignette + animated grain over everything, including the laptop screen -->
+    <div id="film" aria-hidden="true"></div>
+
+    <div id="loader"><p>Turning on the room…</p><progress max="1" value="0"></progress></div>
+
+    <!-- without JavaScript (or for search engines): the portfolio as plain links -->
+    <noscript>
+      <h1>Fabio Antonucci · Hart</h1>
+      <p>Materials engineering student, electronic music producer, iOS developer. Napoli.</p>
+      <p>
+        <a href="https://fabioantonucci.com/">Website</a> ·
+        <a href="https://github.com/haartt">GitHub</a> ·
+        <a href="https://instagram.com/its.haartt">Instagram</a> ·
+        <a href="https://www.linkedin.com/in/fabio-antonucci-8008522a6/">LinkedIn</a>
+      </p>
+    </noscript>
+
+  </body>
+</html>
